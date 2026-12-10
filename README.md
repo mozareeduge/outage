@@ -1,32 +1,20 @@
-# قطعی / OUTAGE
+# Outage / رفته
 
-**by Mohammad Zare (Mozare) · study 01, version 0.3 · [Experience the work](https://mozareeduge.github.io/outage/)**
+**by Mohammad Zare (Mozare) · study 01, version 0.5 · [Experience the work](https://mozareeduge.github.io/outage/)**
 
-*OUTAGE / قطعی* is a browser-native essayistic and concrete poem in six movements, after two handwritten manuscript sheets by the author. A date that disagrees with itself, an address unfolding outwards, a room with two names, a two-hour interval, a receiving surface — and the light that remains after the sources are extinguished.
+A browser-native concrete poem: one handwritten sheet that draws itself. A date written twice, a time near five in the evening, a small home with two names in it, an address running out to a point, an outage with uncertain edges, two arrows that bring light onto a surface, and what is left of the day.
 
-**Status:** published study, version 0.3. The composition is a candidate text: readings marked provisional in [DESIGN.md](DESIGN.md) (the mismatched dates, the approximate interval, the final phrase) remain provisional.
+**Status:** published study, version 0.5. The transcription is listed in [DESIGN.md](DESIGN.md) §2; some readings await the author's confirmation.
 
-**How to cite:** Zare, M. (2026). *OUTAGE / قطعی: Light and Its Remainder* (Study 01, v0.3) [Electronic literature]. https://mozareeduge.github.io/outage/
+**How to cite:** Zare, M. (2026). *Outage / رفته* (Study 01, v0.5) [Electronic literature]. https://mozareeduge.github.io/outage/
 
-**Rights:** All rights reserved; the source is visible for reading, study and citation only. See [RIGHTS.md](RIGHTS.md).
+**Rights:** All rights reserved; the source is visible for reading, study and citation only. See [RIGHTS.md](RIGHTS.md). Typefaces: Damavand (Fontiran, under the author's licence) and Samim (SIL Open Font License 1.1), embedded as subsets.
 
 ---
 
-**Live work:** https://mozareeduge.github.io/outage/
-**Release:** v0.3
-
 ## How to read
 
-Move through the six movements with `ادامه` (Continue) or the movement index. In movement 05, turn on both sources, then extinguish them — the surface keeps what the rays no longer give:
-
-> نور نیست؛ ردّش هست. — *There is no light; its trace is there.*
-
-Two words are linked, and both open in a new tab:
-
-- **بازماندهٔ روز** (final movement) → its [Persian Wikipedia article](https://fa.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B2%D9%85%D8%A7%D9%86%D8%AF%D9%87_%D8%B1%D9%88%D8%B2). Hovering over the word (or tabbing to it) opens a short summary card in the Wikipedia manner, with the book's cover fetched from Wikimedia only at that moment.
-- **mozare** (the dashed name in movement 03 and the second source in movement 05) → [theblackbirdfield.com](https://theblackbirdfield.com/). Clicking the word opens the portfolio in a new tab; clicking the rest of its control still performs the movement's action. The masthead name is the same link, for keyboard readers.
-
-«Begin again» clears the reading. No real outage, clock or optical simulation is performed.
+Watch the sheet write itself. What is drawn warm can be touched (or reached with Tab and Enter), and the drawing goes that way; leave it, and it goes on by itself. Underlined words are links: **mozare** opens [theblackbirdfield.com](https://theblackbirdfield.com/) once its arrow has been sent; **بازمانده‌ی روز** shows a Wikipedia card on hover and opens its [Persian Wikipedia article](https://fa.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B2%D9%85%D8%A7%D9%86%D8%AF%D9%87_%D8%B1%D9%88%D8%B2) on click. Both open in a new tab. Add `?all` to the address to see the whole sheet at once.
 
 ## Relations
 
@@ -68,7 +56,7 @@ python tests/test_prototype.py   # requires Playwright + Chromium; set CHROMIUM_
 
 See `CITATION.cff`, or cite:
 
-> Zare, Mohammad. *OUTAGE / قطعی: Light and Its Remainder*. Study 01, version 0.3, 2026. https://mozareeduge.github.io/outage/
+> Zare, Mohammad. *Outage / رفته*. Study 01, version 0.5, 2026. https://mozareeduge.github.io/outage/
 
 ## Rights
 

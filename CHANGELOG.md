@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.5 — 2026-12-10 · the author's second pass
+
+- Interval: «از حدود ۳ عصر» / «تا نزدیک ۵ غروب». Ending: «اینا رو نوشتم ولی / ایشی‌گورو نیستم»; the arrow figure under بازمانده‌ی روز removed.
+- Type: Damavand ExtraBold for the spoken lines, Samim for the rest (both embedded as subsets); Vazirmatn removed.
+- Lines level, no hand slant.
+- Clickables: touchable branches warm until used; links underlined; no focus box after a click.
+
+## 0.4 — 2026-12-10 · one sheet, the author's words only
+
+- At the author's direction: every added phrase, label, counter, masthead and the six-movement “next” structure removed. Only the manuscript's words remain.
+- The work is now one sheet that draws itself in the manuscript's own layout; the reader's touch on a branch (منزل کوچکمان, من, the crossed circle, اومده و نیومده, mozare) sends the drawing that way, and the sheet continues by itself when left alone.
+- Drawings redone as exact hairline geometry with tangent-true arrowheads; Vazirmatn (OFL) embedded.
+- Light without words: a moving band of daylight, the lamp going out at Outage, a flicker at اومده و نیومده, light kept on the surface after the arrows fade, the last daylight settling on بازمانده‌ی روز.
+- Tests rewritten for the single sheet.
+
 ## 0.3 — 2026-12-10 · public study edition
 
 - Polished from the private candidate 0.2 and published as a public GitHub Pages work.
