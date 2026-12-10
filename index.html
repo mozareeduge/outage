@@ -26,6 +26,12 @@ a.mark:hover{color:var(--accent)}
 .word-link{color:inherit;text-decoration:underline dotted var(--accent) 1px;text-underline-offset:4px}
 .word-link:hover{color:var(--accent)}
 @media(max-width:700px){.wiki-card{width:min(310px,86vw);font-size:14px}.wiki-card img{width:70px}}
+/* First-screen fit on short desktop windows; 44px touch targets for the movement index on phones. */
+@media(min-width:701px) and (max-height:850px){.scene{min-height:520px}.hero{margin-top:38px}}
+@media(max-width:700px){.index button{min-height:44px}}
+a.mark{display:inline-block;padding:5px 0}
+.back{min-height:44px;display:inline-flex;align-items:center}
+.quiet{min-height:44px}
 </style></head>
 <body><div class="shell"><header class="mast"><a class="mark" href="https://theblackbirdfield.com/" target="_blank" rel="noopener" aria-label="Mozare — The Black Bird Field portfolio (opens in a new tab)">mozare<span aria-hidden="true">.</span><small>FIELD / STUDY 01</small></a><div class="mast-right"><span class="meta">Browser-native poem<br>Study 01 · 2026</span><button class="quiet" id="about">About this study</button></div></header>
 <div class="layout"><aside class="margin" aria-label="Reading route"><nav class="index" id="index" aria-label="Movements"></nav><div class="v">A reading leaves a trace.<br><br>No connection is being measured.<br>Nothing is transmitted.</div></aside><main class="main" id="main">
