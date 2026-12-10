@@ -4,9 +4,10 @@ from playwright.sync_api import sync_playwright
 import shutil, os
 root = Path(__file__).resolve().parent.parent
 uri = (root / 'index.html').as_uri()
-WORDS = ['در ۱۸ آذر', '۱۴۰۵', 'and/و', '6 Dec', '2026', 'ساعت نزدیک ۵ غروب', 'منزل کوچکمان', 'من', 'mozare',
-         'تهران', 'ایران', 'رفته', 'Outage', 'از حدود ۳ عصر', 'تا نزدیک ۵ غروب', 'اومده و نیومده',
-         'مشغولم', 'به تماشای', 'بازمانده‌ی روز', 'اینا رو نوشتم ولی', 'ایشی‌گورو نیستم']
+WORDS = ['در ۱۸ آذر ۱۴۰۵', 'and/و', '9 Dec 2026', 'ساعت نزدیک', 'غروب', 'منزل خندان', 'من', 'mozare',
+         'خ زارتشت', 'خ شریعتی', 'تهران', 'ایران', 'برق رفته', 'Power Outage', 'از حدود', 'عصر',
+         'تا نزدیک', 'غروب', 'اومده و نیومده', 'مشغولم', 'به تماشای', 'بازمانده‌ی روز',
+         'اینا رو نوشتم ولی', 'ایشی‌گورو نیستم']
 with sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH') or shutil.which('chromium') or None, headless=True)
     for w, h in [(1440, 900), (390, 844)]:
@@ -16,11 +17,11 @@ with sync_playwright() as pw:
         page.on('request', lambda r: requests.append(r.url))
         # 1. the whole sheet at once
         page.goto(uri + '?all'); page.wait_for_function("document.documentElement.dataset.state==='written'")
-        texts = page.eval_on_selector_all('#sheet text', 'ts=>ts.map(t=>t.textContent.trim()).filter(t=>t&&t!=="–"&&t!=="/")')
+        texts = page.eval_on_selector_all('#sheet text', 'ts=>ts.filter(t=>!t.closest(".calgrid")&&!t.closest(".clockg")).map(t=>t.textContent.trim()).filter(t=>t&&t!=="–"&&t!=="/")')
         assert sorted(texts) == sorted(WORDS), set(texts) ^ set(WORDS)          # only the manuscript's words
-        assert page.locator('#sheet text:not(.on)').count() == 0
+        assert page.evaluate("() => [...document.querySelectorAll('#sheet text:not(.on)')].filter(t=>!t.closest('.calgrid')&&!t.closest('.clockg')).length") == 0
         assert page.evaluate("document.documentElement.classList.contains('off')")   # the outage left the lamp off
-        assert 'past' in page.get_attribute('#ray1', 'class') and 'on' in page.get_attribute('#glow2', 'class')  # rays gone, light stays
+        assert 'past' in page.get_attribute('#ray1', 'class') and 'on' in page.get_attribute('#aggDot', 'class') and 'past' in page.get_attribute('#agg', 'class')  # rays aggregated, dot stays
         assert page.get_attribute('#aMz', 'href') == 'https://theblackbirdfield.com/' and page.get_attribute('#aMz', 'target') == '_blank'
         assert page.get_attribute('#aRem', 'target') == '_blank'
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')

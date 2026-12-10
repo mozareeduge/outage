@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.6 — 2026-12-10 · Power Outage / برق رفته: the polished UI language
+
+- Renamed throughout: **Power Outage / برق رفته** (was Outage / رفته).
+- Type: **Damavand ExtraBold for all text** (Latin included); Samim removed.
+- Date as a dual calendar element: paired mini-months آذر ۱۴۰۵ ‖ December 2026, with ۱۸ آذر / **9 Dec 2026** highlighted (author-corrected from the sheet's written 6 Dec).
+- Digits ۳ and ۵ replaced by **live analog clocks** that creep in real seconds from 2:57 / 4:57 toward 3 and 5 while the reader stays; no AM/PM (عصر / غروب carry it). The two near-5 clocks (top box and تا نزدیک ۵ غروب) are one synced clock.
+- منزل خندان (author's reading) with a pulsing location pin; touching it writes the full address خ زارتشت – خ شریعتی – تهران – ایران (street names now published at the author's direction; withheld until 0.5).
+- من and mozare carry filled profile silhouettes with a pulsing ring while touchable.
+- The crossed circle replaced by a **power-off symbol** ⏻, arrowing to برق رفته / Power Outage.
+- The hatched surface with its glow mounds replaced by an **aggregator**: both arrows converge to one warm node, then a single arrow into the final lines; the small struck mark above ایشی‌گورو نیستم deleted.
+- Kept: the blackened interface, the daylight beam, self-drawing emergence, `?all`, no network.
+
 ## 0.5 — 2026-12-10 · the author's second pass
 
 - Interval: «از حدود ۳ عصر» / «تا نزدیک ۵ غروب». Ending: «اینا رو نوشتم ولی / ایشی‌گورو نیستم»; the arrow figure under بازمانده‌ی روز removed.

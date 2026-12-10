@@ -1,19 +1,19 @@
 cff-version: 1.2.0
 message: "If you cite this work, please use the metadata below."
-title: "Outage / رفته"
+title: "Power Outage / برق رفته"
 abstract: >
   A browser-native concrete poem: one handwritten sheet that draws itself,
   using only the manuscript's words. A date written twice, a time near five
-  in the evening, a small home with two names, an address running out to a
-  point, an outage with uncertain edges, two arrows bringing light onto a
-  surface, and what is left of the day.
+  in the evening, a smiling home under a location pin, an address running
+  out to a point, a power outage with uncertain edges, two streams of light
+  gathered into one arrow, and what is left of the day.
 authors:
   - family-names: Zare
     given-names: Mohammad
     orcid: "https://orcid.org/0009-0002-9032-3614"
     alias: Mozare
 type: software
-version: "0.5"
+version: "0.6"
 date-released: 2026-12-10
 url: "https://mozareeduge.github.io/outage/"
 repository-code: "https://github.com/mozareeduge/outage"
