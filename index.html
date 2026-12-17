@@ -578,5 +578,44 @@ window.outage = { run, begin, done: () => [...done] };
 document.fonts.ready.then(begin);
 })();
 </script>
+<style>
+#statement-open{position:fixed;top:max(12px,env(safe-area-inset-top));left:max(12px,env(safe-area-inset-left));z-index:4;border:1px solid #777;background:#efefed;color:#262626;padding:7px 12px;border-radius:4px;font:14px "Outage Damavand",sans-serif;cursor:pointer}
+@media(max-width:850px){#statement-open{position:static;align-self:flex-end;margin-top:12px;order:3}#artist-statement{order:4}}
+#statement-open:focus-visible,#artist-statement button:focus-visible{outline:2px solid #9a552d;outline-offset:3px}
+#artist-statement{box-sizing:border-box;width:min(620px,calc(100vw - 28px));max-height:calc(100dvh - 32px);overflow:auto;border:1px solid #777;border-radius:6px;background:#efefed;color:#262626;padding:clamp(20px,5vw,36px);font:17px/1.85 "Outage Damavand",sans-serif;text-align:start}
+#artist-statement::backdrop{background:rgba(20,20,20,.62)}
+#artist-statement h2{font-size:23px;margin:0 0 16px}
+#artist-statement p{margin:0 0 1em}
+#artist-statement section+section{border-top:1px solid #aaa;margin-top:24px;padding-top:24px}
+#artist-statement [lang=en]{line-height:1.55}
+#artist-statement button{display:block;margin:0 0 16px auto;border:1px solid #777;border-radius:4px;background:transparent;color:inherit;padding:5px 12px;font:inherit;cursor:pointer}
+</style>
+<button id="statement-open" type="button" aria-haspopup="dialog" aria-controls="artist-statement">Statement / بیانیه</button>
+<dialog id="artist-statement" aria-label="Artist’s statement / بیانیه‌ی هنرمند" dir="rtl">
+<button type="button" id="statement-close" aria-label="Close / بستن">بستن / Close</button>
+<section lang="fa" dir="rtl">
+<h2>برق رفته</h2>
+<p>اگر بخواهم این صفحه را پاک‌نویس کنم، نورش را هم باید پاک‌نویس کنم؟</p>
+<p>هجدهم آذر ۱۴۰۵، از حدود سه‌ی عصر تا نزدیک پنج غروب، در خانه‌ای در تهران برق رفته بود. آمده و نیامده دوباره رفت. من چیزهایی می‌نوشتم. در عکسی که از آن صفحه مانده، باریکه‌ای از نور روز افتاده روی خطم.</p>
+<p>روی صفحه‌ی نمایش، با لمس یک کلمه می‌شود فلشی را راه انداخت. چیزی را هم که لمس نکنید، فلش خودش بعد از چند لحظه راه می‌افتد. به نور هم می‌شد جهت داد.</p>
+<p>در عکس، نور هر جا افتاده، همان‌جا مانده. در این نسخه کمی جابه‌جایش کرده‌ام تا بیفتد روی اسم یکی از کتاب‌های ایشیگورو.</p>
+<p>— mozare</p>
+</section>
+<section lang="en" dir="ltr">
+<h2>Power Outage</h2>
+<p>If I made a fair copy of this page, would I have to make a fair copy of the light too?</p>
+<p>On 9 December 2026, sometime between three in the afternoon and a little before five, the power went out in a house in Tehran. It had barely come back when it went out again. I was writing. In a photograph of the page, a strip of daylight falls across my handwriting.</p>
+<p>On screen, you can set an arrow in motion by touching a word. Even if you touch nothing, the arrow sets off on its own after a few moments. I could give the light a direction too.</p>
+<p>In the photograph, the light stays where it happened to fall. In this version I’ve moved it a little so it falls on the title of a book by Kazuo Ishiguro.</p>
+<p>— mozare</p>
+</section>
+</dialog>
+<script>
+{
+ const statement = document.getElementById('artist-statement');
+ document.getElementById('statement-open').addEventListener('click', () => statement.showModal());
+ document.getElementById('statement-close').addEventListener('click', () => statement.close());
+}
+</script>
 </body>
 </html>
